@@ -70,28 +70,6 @@
 
 ---
 
-# 📊 Estadísticas
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=dnicolle29&show_icons=true&theme=rose_pine&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dnicolle29&layout=compact&theme=rose_pine&hide_border=true"/>
-
-</div>
-
----
-
-# 🌸 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dnicolle29&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
 # 🌷 Actualmente aprendiendo
 
 - 🌸 Inteligencia Artificial
