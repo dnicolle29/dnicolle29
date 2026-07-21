@@ -19,13 +19,42 @@
 
 ---
 
-# 💕 Tecnologías
+## 💻 Lenguajes
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,php,javascript,html,css"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=python,java,php,laravel,html,css,javascript,git,github,mysql,postgres,vscode"/>
+---
 
-</div>
+## 🎨 Tecnologías
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tailwind"/>
+</p>
+
+---
+
+## 🗄️ Bases de Datos
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres"/>
+</p>
+
+---
+
+## 🛠️ Herramientas
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,vite"/>
+</p>
+
+---
+
+## 🧰 Entorno de Desarrollo
+
+- 🚀 Laragon
+- 🟠 XAMPP
 
 ---
 
