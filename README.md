@@ -4,7 +4,7 @@
 
 ### 💻 Software Development Student 🇵🇦
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=EC4899&center=true&vCenter=true&width=600&lines=Machine+Learning+Enthusiast;Web+Developer;Always+Learning+New+Things+%F0%9F%8C%B8" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=EC4899&center=true&vCenter=true&width=600&lines=Web+Developer;Always+Learning+New+Things+%F0%9F%8C%B8" />
 
 </div>
 
